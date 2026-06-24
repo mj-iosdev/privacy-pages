@@ -41,21 +41,15 @@ We use RevenueCat to process in-app purchases. RevenueCat collects purchase hist
 |---------|---------|---------------|----------------|
 | Firebase Analytics | Usage analytics and crash reporting | Device info, events, screen views | [Firebase Privacy](https://firebase.google.com/support/privacy) |
 | Google AdMob | In-app advertising | Advertising ID, device info, IP | [Google Privacy](https://policies.google.com/privacy) |
-| RevenueCat | In-app purchase management | Purchase history, entitlement status | [RevenueCat Privacy](https://www.revenuecat.com/privacy) |
-| Backend API (self-hosted) | User accounts and data sync | Name, email, hashed password | Contact us for details |
 
 ## 5. Data Storage and Security
 
 - **Local Storage** — Puzzle progress, preferences, and auth tokens are stored locally using AsyncStorage (general data) and expo-secure-store (sensitive credentials). Secure Store uses the device's hardware-backed encryption (Keychain on iOS, EncryptedSharedPreferences on Android).
-- **Server Storage** — Account data is transmitted to and stored on our backend servers via encrypted HTTPS connections.
-- **Authentication** — We use JWT-based authentication with access and refresh tokens. Sessions expire after 7 days of inactivity.
 
 ## 6. Data Retention
 
-- **Account Data** — Retained until you delete your account. You can request account deletion by contacting us.
 - **Local Data** — Remains on your device until you clear app data or uninstall the App.
 - **Analytics Data** — Retained by Firebase per their data retention policies.
-- **Purchase Data** — Retained by RevenueCat as required for receipts and refunds.
 
 ## 7. Your Rights
 
@@ -64,15 +58,13 @@ Depending on your jurisdiction, you may have the right to:
 - Access the personal data we hold about you
 - Request correction or deletion of your data
 - Withdraw consent for analytics and advertising (see Section 8)
-- Export your data in a portable format
 
-To exercise these rights, contact us at the email address below.
+To exercise these rights, contact us at the email address below. team@codealchemy.tech
 
 ## 8. Opt-Out Choices
 
 - **Analytics** — You may opt out of Firebase Analytics by disabling analytics in your device settings or by contacting us.
 - **Personalized Ads** — You can limit ad tracking in your device settings (iOS: Settings > Privacy > Tracking; Android: Settings > Google > Ads > Opt out of Ads Personalization).
-- **Account Deletion** — Contact us to request deletion of your account and associated server data.
 
 ## 9. Children's Privacy
 
@@ -86,9 +78,9 @@ We may update this Privacy Policy from time to time. Material changes will be no
 
 For questions about this Privacy Policy or to exercise your data rights, contact us at:
 
-**Email:** privacy@arrowone.app
+**Email:** team@codealchemy.tech
 
 ---
 
-**App:** ArrowOne
+**App:** Arrow Puzzle
 **Bundle ID:** com.orangeapp.arrowone
